@@ -1,3 +1,13 @@
 __pycache__/
 *.pyc
 diagnostic_report.txt
+
+# Local reports and logs
+reports/
+diagnostic_report*.txt
+
+# Local backups and temporary scripts
+network_check_*backup.py
+network_check_*verified.py
+network_check_broken_*.py
+upgrade_v27.py

@@ -1,37 +1,46 @@
-NetworkDiagnostic
+# NetworkDiagnostic
 
-A Python-based network diagnostic tool built for network troubleshooting and ethical learning.
+A Python-based network diagnostic and report analysis toolkit for
+authorized network troubleshooting and educational learning.
 
-Features
+## Features
 
-- Basic network connectivity checks
-- Network diagnostic information
-- Simple command-line interface
-- Lightweight Python implementation
+### Network Diagnostic v2.7
+- Network interface information
+- Gateway detection
+- DNS connectivity check
+- Internet connectivity check
+- HTTPS connectivity check
+- IPv4 and IPv6 TCP connectivity checks
+- Latency measurements
+- Network quality score
+- Automatic recommendations
+- JSON and text reports
 
-Requirements
+### Report Analyzer v2.8
+- Reads saved JSON reports
+- Displays latest network status
+- Compares historical quality scores
+- Calculates average, highest and lowest scores
+- Shows score trends
+- Displays IPv4 and IPv6 status
+
+## Requirements
 
 - Python 3
-- Kali Linux / Linux / Termux
+- Kali Linux, Linux or Termux
 
-Installation
+## Installation
 
+```bash
 git clone https://github.com/tharakasachintha1997-star/NetworkDiagnostic.git
 cd NetworkDiagnostic
-
-Usage
-
 python3 network_check.py
-
+python3 report_analyzer.py
+python3 -m unittest discover -s tests -v
 Purpose
-
-This project is designed for educational purposes and authorized network troubleshooting.
-
+Designed for educational purposes and authorized network troubleshooting.
 Author
-
 tharakasachintha1997-star
-
 License
-
-MIT0
-
+MIT No Attribution (MIT-0)
